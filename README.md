@@ -1,4 +1,4 @@
-Sruthi.K
+Sruthi.k
 
 B.Tech Information Technology
 
